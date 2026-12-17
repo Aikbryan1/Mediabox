@@ -1,0 +1,24 @@
+[
+  {
+    "id": "example-franchise",
+    "title": "Example Franchise",
+    "entries": [
+      {
+        "title": "Example Movie",
+        "year": 2024,
+        "media_type": "movie",
+        "owned": true,
+        "aliases": [],
+        "tmdb_id": 12345,
+        "overview": "Optional synopsis for a missing-entry preview."
+      },
+      {
+        "title": "Example Series",
+        "year": 2025,
+        "media_type": "tv",
+        "owned": false,
+        "aliases": []
+      }
+    ]
+  }
+]
